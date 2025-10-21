@@ -1,0 +1,21 @@
+server:
+  port: 8080
+
+app:
+  alphavantage:
+    base: "https://www.alphavantage.co"
+    api-key: "ZATVCLAYBOXT420X"
+  weatherapi:
+    base: "https://api.weatherapi.com"
+    api-key: "d65911fae745437eb30140632252110"
+  newsapi:
+    base: "https://newsapi.org"
+    api-key: "467514cbdf18495c9d749f78670a1151"
+
+gemini:
+  api-key: "AIzaSyDeMnKPj1TTB2Y_zChVdUrPV6wUCQzsDuE"
+
+logging:
+  level:
+    root: INFO
+    com.example.chatbot: DEBUG

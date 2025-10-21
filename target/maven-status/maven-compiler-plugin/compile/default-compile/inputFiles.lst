@@ -1,0 +1,10 @@
+D:\1st\spring-llm-chatbot\src\main\java\com\example\chatbot\controller\WeatherController.java
+D:\1st\spring-llm-chatbot\src\main\java\com\example\chatbot\controller\ChatController.java
+D:\1st\spring-llm-chatbot\src\main\java\com\example\chatbot\dto\ChatResponse.java
+D:\1st\spring-llm-chatbot\src\main\java\com\example\chatbot\ChatbotApplication.java
+D:\1st\spring-llm-chatbot\src\main\java\com\example\chatbot\dto\ChatRequest.java
+D:\1st\spring-llm-chatbot\src\main\java\com\example\chatbot\config\GenAiConfig.java
+D:\1st\spring-llm-chatbot\src\main\java\com\example\chatbot\service\WeatherService.java
+D:\1st\spring-llm-chatbot\src\main\java\com\example\chatbot\service\StockService.java
+D:\1st\spring-llm-chatbot\src\main\java\com\example\chatbot\service\NewsService.java
+D:\1st\spring-llm-chatbot\src\main\java\com\example\chatbot\service\GeminiService.java
